@@ -46,7 +46,7 @@ DescribeUFileMediaTask  轮询 Status
 Status 变为 success / fail 后停止轮询
 ```
 
-- 轮询间隔建议 **2 分钟**，实测后端接单延迟从数十秒到 10 分钟不等，首次状态变化不会立刻出现。
+- 轮询间隔建议 **不低于 1 分钟**，实测后端接单延迟从数十秒到 10 分钟不等，首次状态变化不会立刻出现。
 - 务必同时处理 `fail`，只等 `success` 会在任务失败时陷入无限等待。注意失败态取值是 `fail`，不是 `failed`。
 - 状态 `success` 后，从返回的 `OutputBucket` 与 `OutputObject` 获取成片。
 
