@@ -20,7 +20,6 @@
 - [产品概述](introduction/concept.md)
 - [功能概览](introduction/functions.md)
 - [使用限制](introduction/use_limit.md)
-- [词汇表](_glossary.md)
 
 ## 2.购买及付费
 
