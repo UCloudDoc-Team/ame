@@ -9,39 +9,37 @@
 
 典型使用场景包括 AIGC 生成视频的超分交付、老片与翻录素材的高清重制、UGC 视频画质修复。产品同时提供控制台操作与 OpenAPI 两种使用方式。
 
-> 当前仅支持 `cn-wlcb`（华北-乌兰察布）地域，详见 [使用限制](introduction/use_limit.md)。
-
-#### <center>[了解](#1了解)   |   [购买及付费](#2购买及付费)   |   [使用指南](#3使用指南)   |   [常见问题](#4常见问题)</center>
+> 当前仅支持 `cn-wlcb`（华北-乌兰察布）地域，详见 [使用限制](/ame/introduction/use_limit.md)。
 
 ## 1.了解
 
 从产品定位、能力边界和应用场景入手，快速判断本产品是否适合您的业务。
 
-- [产品概述](introduction/concept.md)
-- [功能概览](introduction/functions.md)
-- [使用限制](introduction/use_limit.md)
+- [产品概述](/ame/introduction/concept.md)
+- [功能概览](/ame/introduction/functions.md)
+- [使用限制](/ame/introduction/use_limit.md)
 
 ## 2.购买及付费
 
 超分转码与画质评测均为后付费服务，与 UFile 的存储、流量费用分开计费。
 
-- [计费规则](bill/billing_rules.md)
+- [计费规则](/ame/bill/billing_rules.md)
 
 ## 3.使用指南
 
 - 快速上手
-  - [使用控制台完成第一次超分转码](quick/how_to_use.md)
+  - [使用控制台完成第一次超分转码](/ame/quick/how_to_use.md)
 - 接口说明
-  - [接口概览与调用流程](api/api_overview.md)
-  - [CreateUFileMediaTask — 创建转码任务](api/create_media_task.md)
-  - [DescribeUFileMediaTask — 查询转码任务](api/describe_media_task.md)
-  - [CreateUFileMediaEvalTask — 创建评测任务](api/create_eval_task.md)
-  - [DescribeUFileMediaEvalTask — 查询评测结果](api/describe_eval_task.md)
-- [错误码与返回说明](api/error_code.md)
+  - [接口概览与调用流程](/ame/api/api_overview.md)
+  - [CreateUFileMediaTask — 创建转码任务](/ame/api/create_media_task.md)
+  - [DescribeUFileMediaTask — 查询转码任务](/ame/api/describe_media_task.md)
+  - [CreateUFileMediaEvalTask — 创建评测任务](/ame/api/create_eval_task.md)
+  - [DescribeUFileMediaEvalTask — 查询评测结果](/ame/api/describe_eval_task.md)
+- [错误码与返回说明](/ame/api/error_code.md)
 
 ## 4.常见问题
 
 - 任务与状态相关
-  - [任务一直停留在 init 或 running 怎么办](faq.md#任务长时间没有状态变化)
+  - [任务一直停留在 init 或 running 怎么办](/ame/faq.md#任务长时间没有状态变化)
 - 画质与模板选择
-  - [如何判断某一档模板是否适合这批片源](faq.md#如何判断某一档模板是否适合这批片源)
+  - [如何判断某一档模板是否适合这批片源](/ame/faq.md#如何判断某一档模板是否适合这批片源)
