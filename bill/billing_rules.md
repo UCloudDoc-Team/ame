@@ -21,7 +21,7 @@
 | 大模型版 | 2.25 | 4.5 | 9 | 18 |
 | 专业版 | 6.75 | 13.5 | 27 | 54 |
 
-> 表中为线上（生产环境）单价。标准版对应 `MP4-*-UHD-UMedia` 模板，大模型版对应 `VIS-*-UMedia_Std` 模板，专业版对应 `VIS-*-UMedia` 模板，模板与版本的对应关系见 [功能概览](/ame/introduction/functions.md)。
+> 表中为线上（生产环境）单价。标准版对应 `MP4-*-UHD-UMedia` 模板，大模型版对应 `VIS-*-UMedia` 模板，专业版对应 `VIS-*-UMedia_Pro` 模板，模板与版本的对应关系见 [功能概览](/ame/introduction/functions.md)。
 
 ## 视频测评定价
 

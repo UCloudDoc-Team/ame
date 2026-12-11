@@ -17,8 +17,8 @@
 | 版本 | 模板 | 定位 |
 | --- | --- | --- |
 | 标准版 | `MP4-720P-UHD-UMedia`、`MP4-1080P-UHD-UMedia`、`MP4-2K-UHD-UMedia`、`MP4-4K-UHD-UMedia` | 传统超分算法，性价比最高，适合大批量常规处理 |
-| 大模型版 | `VIS-720P-UMedia_Std`、`VIS-1080P-UMedia_Std`、`VIS-2K-UMedia_Std`、`VIS-4K-UMedia_Std` | 大模型超分，细节重建能力更强 |
-| 专业版 | `VIS-720P-UMedia`、`VIS-1080P-UMedia`、`VIS-2K-UMedia`、`VIS-4K-UMedia` | 效果最好，单价最高，适合高价值片源 |
+| 大模型版 | `VIS-720P-UMedia`、`VIS-1080P-UMedia`、`VIS-2K-UMedia`、`VIS-4K-UMedia` | 大模型超分，细节重建能力更强 |
+| 专业版 | `VIS-720P-UMedia_Pro`、`VIS-1080P-UMedia_Pro`、`VIS-2K-UMedia_Pro`、`VIS-4K-UMedia_Pro` | 效果最好，单价最高，适合高价值片源 |
 
 同一源视频在不同版本下的处理效果存在差异，可先各跑一小段对比后再决定批量参数。各档位单价见 [计费规则](/ame/bill/billing_rules.md)。
 
