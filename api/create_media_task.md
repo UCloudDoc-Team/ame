@@ -42,18 +42,18 @@
 | 标准版 | `MP4-1080P-UHD-UMedia` | 1080P |
 | 标准版 | `MP4-2K-UHD-UMedia` | 2K |
 | 标准版 | `MP4-4K-UHD-UMedia` | 4K |
-| 大模型版 | `VIS-720P-UMedia_Std` | 720P |
-| 大模型版 | `VIS-1080P-UMedia_Std` | 1080P |
-| 大模型版 | `VIS-2K-UMedia_Std` | 2K |
-| 大模型版 | `VIS-4K-UMedia_Std` | 4K |
-| 专业版 | `VIS-720P-UMedia` | 720P |
-| 专业版 | `VIS-1080P-UMedia` | 1080P |
-| 专业版 | `VIS-2K-UMedia` | 2K |
-| 专业版 | `VIS-4K-UMedia` | 4K |
+| 大模型版 | `VIS-720P-UMedia` | 720P |
+| 大模型版 | `VIS-1080P-UMedia` | 1080P |
+| 大模型版 | `VIS-2K-UMedia` | 2K |
+| 大模型版 | `VIS-4K-UMedia` | 4K |
+| 专业版 | `VIS-720P-UMedia_Pro` | 720P |
+| 专业版 | `VIS-1080P-UMedia_Pro` | 1080P |
+| 专业版 | `VIS-2K-UMedia_Pro` | 2K |
+| 专业版 | `VIS-4K-UMedia_Pro` | 4K |
 
 输出分辨率高于源视频分辨率时执行超分处理。输出文件体积通常显著大于源文件，分辨率越高增幅越大。
 
-!> 三个版本的单价差异很大（专业版约为标准版的 11 倍），提交前请确认模板名与预期版本一致。带 `_Std` 后缀的是大模型版，容易被误认为专业版的变体。
+!> 三个版本的单价差异很大（专业版约为标准版的 11 倍），提交前请确认模板名与预期版本一致。不带后缀的 `VIS-` 是大模型版，容易被误认为专业版的变体。
 
 ## 请求示例
 
