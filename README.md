@@ -28,7 +28,7 @@
 ## 3.使用指南
 
 - 快速上手
-  - [使用控制台完成第一次超分转码](/ame/quick/how_to_use.md)
+  - [使用控制台完成超分转码](/ame/quick/how_to_use.md)
 - 接口说明
   - [接口概览与调用流程](/ame/api/api_overview.md)
   - [CreateUFileMediaTask — 创建转码任务](/ame/api/create_media_task.md)
