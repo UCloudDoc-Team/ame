@@ -24,9 +24,9 @@
 
 | 版本 | 模板 | 说明 |
 | --- | --- | --- |
-| 标准版 | `MP4-720P-UHD-UMedia`、`MP4-1080P-UHD-UMedia`、`MP4-2K-UHD-UMedia`、`MP4-4K-UHD-UMedia` | 传统超分算法，性价比最高，适合大批量常规处理 |
+| 标准版 | `MP4-720P-UHD-UMedia`、`MP4-1080P-UHD-UMedia`、`MP4-2K-UHD-UMedia`、`MP4-4K-UHD-UMedia` | 传统超分算法，性价比较高，适合大批量常规处理 |
 | 大模型版 | `VIS-720P-UMedia`、`VIS-1080P-UMedia`、`VIS-2K-UMedia`、`VIS-4K-UMedia` | 大模型超分，细节重建能力更强 |
-| 专业版 | `VIS-720P-UMedia_Pro`、`VIS-1080P-UMedia_Pro`、`VIS-2K-UMedia_Pro`、`VIS-4K-UMedia_Pro` | 效果最好，单价最高，适合高价值片源 |
+| 专业版 | `VIS-720P-UMedia_Pro`、`VIS-1080P-UMedia_Pro`、`VIS-2K-UMedia_Pro`、`VIS-4K-UMedia_Pro` | 影视级极致画质，单价较高，适合高价值片源 |
 
 每个版本都有 720P / 1080P / 2K / 4K 四档输出分辨率。模板名中不带后缀的 `VIS-` 系列是大模型版，带 `_Pro` 后缀的 `VIS-` 系列是专业版，`MP4-` 系列是标准版，三者的模板名互不通用。
 

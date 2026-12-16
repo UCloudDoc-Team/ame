@@ -8,7 +8,7 @@
 * 计费
    * [计费规则](/ame/bill/billing_rules.md)
 * 快速上手
-   * [使用控制台完成第一次超分转码](/ame/quick/how_to_use.md)
+   * [使用控制台完成超分转码](/ame/quick/how_to_use.md)
 * 接口说明
    * [接口概览与调用流程](/ame/api/api_overview.md)
    * 转码任务
